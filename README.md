@@ -4,11 +4,11 @@ Proyecto integrador de Inteligencia Artificial — Universidad Veracruzana, LIS 
 
 ## Integrantes
 
-- Carlos de Jesús Miranda Becerra — matrícula pendiente
-- María Montserrat Maldonado Barrientos — matrícula pendiente
-- Ethan Yael Sarricolea Cortés — matrícula pendiente
-- Erick Daniel Martínez Martínez — matrícula pendiente
-- Enrique Vidó Villalvazo — matrícula pendiente
+- Carlos de Jesús Miranda Becerra — zs23017355
+- María Montserrat Maldonado Barrientos — zs23017382
+- Ethan Yael Sarricolea Cortés — zs23017351
+- Erick Daniel Martínez Martínez — zs23021810
+- Enrique Vidó Villalvazo — zs23017366
 
 ## Descripción
 
